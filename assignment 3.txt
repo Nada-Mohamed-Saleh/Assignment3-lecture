@@ -1,0 +1,30 @@
+-Revision
+-MCQ
+1-Hyper Text Markup Language
+2- <h1>
+3-<br>
+4-<i>
+5-<a href="http://www.w3schools.com">W3Schools</a>
+6-/
+7-<table><tr><td>
+8-<ol>
+9-<ul>
+10-Img src="image.gif" alt="MyImage"
+11-Anchor
+
+-Exercise
+-True or False
+1-False
+2-False
+3-True
+4-True
+5-False
+
+
+-MCQ
+1-action
+2-It provides a user-friendly description for an input element
+3-Groups related elements within a form
+4-<footer>
+5-&lt;
+
